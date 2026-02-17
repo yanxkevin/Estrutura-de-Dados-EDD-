@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+// Função recursiva
+int calcular(int n) {
+    if (n == 0)
+        return 0;
+    else if (n == 1)
+        return 1;
+    else
+        return calcular(n - 1) + calcular(n - 2);
+}
+
+int main() {
+    int N;
+
+    printf("Digite um valor para N: ");
+    scanf("%d", &N);
+
+    printf("Resultado: %d\n", calcular(N));
+
+    return 0;
+}
