@@ -1,0 +1,25 @@
+#include <stdio.h>
+#include <math.h>
+
+int calcular(int n, int b) {
+    if (n == 0)
+        return 1;
+    else
+        return (int) pow(b, n);  
+
+int main() {
+    int N, B;
+
+    printf("Digite a base: ");
+    scanf("%d", &B);
+
+    printf("Digite o expoente: ");
+    scanf("%d", &N);
+
+    printf("Resultado: %d\n", calcular(N, B));
+
+    return 0;
+}
+
+
+
